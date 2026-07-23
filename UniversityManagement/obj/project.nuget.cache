@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "vfdEl055kac=",
+  "success": true,
+  "projectFilePath": "E:\\Sahil\\FRAMEWORKS\\DONTNET\\UniversityManagement\\UniversityManagement\\UniversityManagement.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Pro\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.7\\microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "C:\\Users\\Pro\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "E:\\Sahil\\FRAMEWORKS\\DONTNET\\UniversityManagement\\UniversityManagement\\UniversityManagement.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\Sahil\\FRAMEWORKS\\DONTNET\\UniversityManagement\\UniversityManagement\\UniversityManagement.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
