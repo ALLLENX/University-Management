@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Students · UniversityManagement</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">U</div>
+                <div>
+                    <div class="brand-name">Univerra</div>
+                    <div class="brand-sub">Campus OS</div>
+                </div>
+            </div>
+            <nav>
+                <a class="nav-item active"><span class="dot"></span>Students</a>
+                <a class="nav-item"><span class="dot"></span>Departments</a>
+                <a class="nav-item"><span class="dot"></span>Courses</a>
+                <a class="nav-item"><span class="dot"></span>Enrollments</a>
+                <a class="nav-item"><span class="dot"></span>Reports</a>
+            </nav>
+            <div class="upgrade-card">
+                <div class="upgrade-title">Go Premium</div>
+                <p>Unlock analytics, exports & audit logs.</p>
+                <button class="btn btn-primary btn-sm">Upgrade</button>
+            </div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <div>
+                    <h1>Students</h1>
+                    <p class="muted">Manage your enrolled students portfolio</p>
+                </div>
+                <div class="topbar-right">
+                    <div class="api-config">
+                        <input id="apiBase" placeholder="https://api.example.com" />
+                        <button id="saveApi" class="btn btn-ghost">Save</button>
+                    </div>
+                    <div class="avatar">AD</div>
+                </div>
+            </header>
+
+            <section class="stats">
+                <div class="stat-card">
+                    <div class="stat-label">Total Students</div>
+                    <div class="stat-value" id="statTotal">—</div>
+                    <div class="stat-trend up">▲ 4.2%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Departments</div>
+                    <div class="stat-value" id="statDepts">—</div>
+                    <div class="stat-trend up">▲ 1.1%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Active Filter</div>
+                    <div class="stat-value" id="statFilter">All</div>
+                    <div class="stat-trend">Live</div>
+                </div>
+                <div class="stat-card highlight">
+                    <div class="stat-label">API Status</div>
+                    <div class="stat-value" id="statApi">Idle</div>
+                    <div class="stat-trend" id="statApiTime">—</div>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="panel-head">
+                    <h2>Directory</h2>
+                    <div class="filters">
+                        <input id="filterName" placeholder="Search by name…" />
+                        <input id="filterDept" type="number" placeholder="Department ID" />
+                        <button id="applyFilter" class="btn btn-primary">Apply</button>
+                        <button id="resetFilter" class="btn btn-ghost">Reset</button>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Student</th>
+                                <th>Email</th>
+                                <th>Department</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="studentsBody">
+                            <tr><td colspan="5" class="empty">Loading…</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <aside class="detail" id="detailPane">
+            <div class="detail-empty">
+                <div class="detail-icon">◈</div>
+                <div>Select a student to view details</div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
