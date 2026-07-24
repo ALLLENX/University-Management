@@ -118,3 +118,12 @@ E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\obj\Debug\
 E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\obj\Debug\net10.0\UniversityManagement.pdb
 E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\obj\Debug\net10.0\UniversityManagement.genruntimeconfig.cache
 E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\obj\Debug\net10.0\ref\UniversityManagement.dll
+E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\obj\Debug\net10.0\UniversityManagement.MvcApplicationPartsAssemblyInfo.cs
+E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\bin\Debug\net10.0\Microsoft.OpenApi.dll
+E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\bin\Debug\net10.0\UniversityManagement.staticwebassets.runtime.json
+E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\obj\Debug\net10.0\compressed\ts8ienov4y-{0}-0qfoa8av2w-0qfoa8av2w.gz
+E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\obj\Debug\net10.0\compressed\ozx7z5lnfp-{0}-ycvzgkg17g-ycvzgkg17g.gz
+E:\Sahil\FRAMEWORKS\DONTNET\UniversityManagement\UniversityManagement\obj\Debug\net10.0\compressed\7l6i5e4b97-{0}-slgaqjgixp-slgaqjgixp.gz

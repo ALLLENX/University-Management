@@ -2,7 +2,7 @@
 {
     public class CourseRequestDto
     {
-        public string CourseName { get; set; }
-        public string Credit { get; set; }
+        public string ? CourseName { get; set; }
+        public string ? Credit { get; set; }
     }
 }
