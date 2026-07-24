@@ -1,0 +1,12 @@
+﻿namespace UniversityManagement.DTOs.Enrollments
+{
+    public class EnrollmentResponseDto
+    {
+        public int EnrollmentId { get; set; }
+        public int StudentId { get; set; }
+        public int CourseId { get; set; }
+        public DateOnly EnrollmentDate { get; set; }
+        
+
+    }
+}
